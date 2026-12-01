@@ -1,0 +1,12 @@
+{
+  "version": "0.6.0-beta.1",
+  "tag": "v0.6.0-beta.1",
+  "sha256": {
+    ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "README.md": "ef6527b9fb8c7068c40df8cef458bdf618679863441f3fc8b2574a25508cceda",
+    "THIRD-PARTY-NOTICES.txt": "97c038a41e993dfaabd4878ea59112932bfa045f7376bbc1d0a3782955205c50",
+    "assets/index-D1mmRg0r.js": "3bafe0bddce8b5c6bfd49de5d7fb9e53f04103653e76401ac5250163005f16d7",
+    "assets/index-DmJN3hTN.css": "ca5b0ea52b89268e78df520a0b4a67777b7660cad1d73d487ec537a2d9a76126",
+    "index.html": "123202d6294a4511986b0866babba7f3cdf52bc0dc9b058a62ef66fe911e7181"
+  }
+}
