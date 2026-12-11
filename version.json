@@ -1,12 +1,13 @@
 {
-  "version": "0.6.0-beta.1",
-  "tag": "v0.6.0-beta.1",
+  "version": "1.0.0",
+  "tag": "v1.0.0",
+  "source_commit": "c96f7c41044806b9c38daf6c52fcf801d959105b",
   "sha256": {
     ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "README.md": "ef6527b9fb8c7068c40df8cef458bdf618679863441f3fc8b2574a25508cceda",
-    "THIRD-PARTY-NOTICES.txt": "97c038a41e993dfaabd4878ea59112932bfa045f7376bbc1d0a3782955205c50",
-    "assets/index-D1mmRg0r.js": "3bafe0bddce8b5c6bfd49de5d7fb9e53f04103653e76401ac5250163005f16d7",
-    "assets/index-DmJN3hTN.css": "ca5b0ea52b89268e78df520a0b4a67777b7660cad1d73d487ec537a2d9a76126",
-    "index.html": "123202d6294a4511986b0866babba7f3cdf52bc0dc9b058a62ef66fe911e7181"
+    "README.md": "5dbcefe23cd55cceb0d7bdbded522bc49ecbc1a6d3225a975d8ed38fa466dd58",
+    "THIRD-PARTY-NOTICES.txt": "5e71c9e258171db20057ed4bbd8dce187edb09d29316a338dcbc796291150c61",
+    "assets/index-7uJOj2dT.js": "60ea3ddee601c6d578e06b98bb5bb6d0c8b268c4fa4759f05ab75ade1d39a35c",
+    "assets/index-BCF3yxAF.css": "e03994cd897e499e062d8158b4269690411c1d148be9c90973016bb52c7a641a",
+    "index.html": "237f68a9f118882232818cf3fd924ad5531db290549b4079540ae28c9cf79ca1"
   }
 }
