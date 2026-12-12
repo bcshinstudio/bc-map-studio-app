@@ -1,5 +1,4 @@
-# BC Map Studio 1.0.0
+# BC Map Studio 1.1.0
 
-Compiled browser deployment by BC Shin Studio.
+Public browser edition by BC Shin Studio. Import your own artwork or editable map ZIP. Game-specific artwork is not distributed. Local recovery is specific to your browser origin; keep portable ZIP backups.
 Third-party licenses: THIRD-PARTY-NOTICES.txt.
-Large, dense isometric maps may experience intermittent slow frames. Keep backups of editable projects.
